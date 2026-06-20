@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MasaKini Camilan & Snack Box - Snack Premium Higienis</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght=300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            200: '#fde68a',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom smooth transition */
+        .transition-all-300 {
+            transition: all 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-amber-50/30 text-slate-800 antialiased selection:bg-primary-200">
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md z-50 border-b border-amber-100/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                   <div class="flex items-center space-x-2">
+    <!-- 1. Logo Baru Kamu -->
+    <img src="images/logoSatu.jpg" class="w-16 h-16 object-contain" alt="Logo MasaKini">
+    
+   
+                    <div>
+                        <span class="text-xl font-extrabold tracking-tight bg-gradient-to-r from-amber-600 to-orange-500 bg-clip-text text-transparent">MasaKini</span>
+                        <span class="block text-[10px] tracking-wider text-slate-500 font-bold uppercase">Camilan & Snack Box</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8 font-medium text-slate-600">
+                    <a href="#beranda" class="hover:text-amber-500 transition-colors">Beranda</a>
+                    <a href="#keunggulan" class="hover:text-amber-500 transition-colors">Keunggulan</a>
+                    <a href="#menu-tahu" class="hover:text-amber-500 transition-colors">Menu Jagoan</a>
+                    <a href="#simulasi-box" class="hover:text-amber-500 transition-colors">Custom Box</a>
+                    <a href="#paket" class="hover:text-amber-500 transition-colors">Paket Hemat</a>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <a href="https://wa.me/087740358387?text=Halo%20MasaKini%20Camilan,%20saya%20mau%20pesan%20Custom%20Box" target="_blank" class="bg-amber-500 hover:bg-amber-600 text-white font-semibold px-6 py-3 rounded-full transition-all-300 shadow-md hover:shadow-lg inline-flex items-center space-x-2">
+                        <span>Pesan Custom Box</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="p-2 text-slate-600 hover:text-amber-500 focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-amber-100 px-4 pt-2 pb-6 space-y-3 shadow-lg">
+            <a href="#beranda" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-amber-50 hover:text-amber-500 font-medium">Beranda</a>
+            <a href="#keunggulan" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-amber-50 hover:text-amber-500 font-medium">Keunggulan</a>
+            <a href="#menu-tahu" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-amber-50 hover:text-amber-500 font-medium">Menu Jagoan</a>
+            <a href="#simulasi-box" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-amber-50 hover:text-amber-500 font-medium">Custom Box</a>
+            <a href="#paket" class="block px-3 py-2 rounded-lg text-slate-600 hover:bg-amber-50 hover:text-amber-500 font-medium">Paket Hemat</a>
+            <a href="#simulasi-box" class="block text-center w-full bg-amber-500 text-white font-semibold py-3 rounded-xl transition-colors">Pesan Sekarang</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="pt-32 pb-20 md:py-40 bg-gradient-to-b from-amber-50 via-white to-amber-50/20 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Text Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 bg-amber-100 text-amber-800 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold tracking-wide">
+                        <span class="flex h-2 w-2 rounded-full bg-amber-500 animate-pulse"></span>
+                        <span>Menerima Pesanan Wilayah Lokal & Sekitarnya</span>
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-tight">
+                        Camilan Tradisional<br>
+                        <span class="text-amber-500 bg-gradient-to-r from-amber-500 to-orange-500 bg-clip-text text-transparent">Sentuhan Modern</span> & Higienis
+                    </h1>
+                    <p class="text-base sm:text-lg text-slate-600 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                        Kami menghadirkan <strong class="text-amber-600">Tahu Isi Premium</strong> dengan isian ayam mercon lumer, tongkol balado, serta beragam jajanan pasar premium lainnya untuk menyukseskan setiap momen acaramu bersama <strong class="text-amber-600">MasaKini</strong>.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#simulasi-box" class="w-full sm:w-auto text-center bg-amber-500 hover:bg-amber-600 text-white font-bold px-8 py-4 rounded-full transition-all-300 shadow-md hover:shadow-lg">
+                            Mulai Rakit Box Sendiri
+                        </a>
+                        <a href="#menu-tahu" class="w-full sm:w-auto text-center bg-white hover:bg-amber-50 text-slate-700 font-semibold border-2 border-amber-200 px-8 py-4 rounded-full transition-all-300">
+                            Lihat Menu Jagoan
+                        </a>
+                    </div>
+                    <!-- Small Stats -->
+                    <div class="grid grid-cols-3 gap-4 pt-4 border-t border-amber-100 max-w-md mx-auto lg:mx-0">
+                        <div class="text-center lg:text-left">
+                            <span class="block text-2xl font-bold text-slate-900">100%</span>
+                            <span class="text-xs text-slate-500">Halal & Higienis</span>
+                        </div>
+                        <div class="text-center lg:text-left">
+                            <span class="block text-2xl font-bold text-slate-900">10+</span>
+                            <span class="text-xs text-slate-500">Pilihan Snack</span>
+                        </div>
+                        <div class="text-center lg:text-left">
+                            <span class="block text-2xl font-bold text-slate-900">1K+</span>
+                            <span class="text-xs text-slate-500">Box Terkirim</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Images & Design Elements -->
+                <div class="lg:col-span-5 relative flex justify-center">
+                    <div class="relative w-72 h-72 sm:w-96 sm:h-96 rounded-3xl overflow-hidden bg-amber-100 shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500">
+                        <!-- High Quality food style visual represented beautifully -->
+                        <div class="absolute inset-0 bg-slate-900/40 z-10"></div>
+                        <img src="images/gambar1.jpg">
+                        <div class="absolute inset-0 flex flex-col justify-between p-8 text-white z-20">
+                            <div class="flex justify-between items-start">
+                                <i class="fa-solid fa-shuttle-space text-3xl opacity-25"></i>
+                                <span class="bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold">Premium Taste</span>
+                            </div>
+                            <div class="space-y-2 bg-slate-900/60 p-4 rounded-2xl backdrop-blur-sm border border-white/10">
+                                <span class="text-xs tracking-wider uppercase opacity-80 text-amber-300">Rekomendasi Utama</span>
+                                <h3 class="text-xl sm:text-2xl font-black">Tahu Premium Ayam Suwir Mercon</h3>
+                                <p class="text-xs opacity-90">Renyah di luar, pedas gurih melimpah di dalam!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Decorative Floating Elements -->
+                    <div class="absolute -top-4 -left-4 bg-white p-4 rounded-2xl shadow-xl flex items-center space-x-3 border border-amber-50 animate-bounce" style="animation-duration: 3s;">
+                        <span class="text-2xl">🔥</span>
+                        <div>
+                            <span class="block font-bold text-sm text-slate-800">Pedas Mantap</span>
+                            <span class="text-[10px] text-slate-400">Paling Laris</span>
+                        </div>
+                    </div>
+                    <div class="absolute -bottom-4 -right-4 bg-white p-4 rounded-2xl shadow-xl flex items-center space-x-3 border border-amber-50 animate-bounce" style="animation-duration: 4s;">
+                        <span class="text-2xl">🍱</span>
+                        <div>
+                            <span class="block font-bold text-sm text-slate-800">Kemasan Rapih</span>
+                            <span class="text-[10px] text-slate-400">Higienis & Estetik</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keunggulan Section -->
+    <section id="keunggulan" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <span class="text-amber-500 font-bold uppercase tracking-wider text-xs sm:text-sm">Keunggulan Kami</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Mengapa Memilih MasaKini?</h2>
+                <p class="text-slate-500 text-base sm:text-lg">Kami memadukan kualitas rasa rumahan yang lezat dengan standar kebersihan pelayanan yang profesional modern.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                <!-- Card 1 -->
+                <div class="bg-amber-50/50 p-8 rounded-2xl border border-amber-100 hover:shadow-xl transition-all-300 group">
+                    <div class="w-14 h-14 bg-amber-500 text-white rounded-xl flex items-center justify-center text-2xl shadow-md mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Sangat Higienis</h3>
+                    <p class="text-slate-600 leading-relaxed">Semua snack diproduksi dengan higienis menggunakan standar sarung tangan dapur, bahan pilihan berkualitas tinggi, serta wadah mika tertutup.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-amber-50/50 p-8 rounded-2xl border border-amber-100 hover:shadow-xl transition-all-300 group">
+                    <div class="w-14 h-14 bg-amber-500 text-white rounded-xl flex items-center justify-center text-2xl shadow-md mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Custom Bebas Sesuai Budget</h3>
+                    <p class="text-slate-600 leading-relaxed">Fitur simulasi inovatif kami mempermudah Anda merancang sendiri isi snack box impian disesuaikan dengan anggaran Anda secara langsung.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-amber-50/50 p-8 rounded-2xl border border-amber-100 hover:shadow-xl transition-all-300 group">
+                    <div class="w-14 h-14 bg-amber-500 text-white rounded-xl flex items-center justify-center text-2xl shadow-md mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Tepat Waktu & Hangat</h3>
+                    <p class="text-slate-600 leading-relaxed">Pengiriman diatur presisi sesuai jadwal acara, dan khusus gorengan tahu kami proses sesaat sebelum kirim agar tetap hangat dan renyah.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Jagoan Section -->
+    <section id="menu-tahu" class="py-20 bg-amber-50/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <span class="text-amber-500 font-bold uppercase tracking-wider text-xs sm:text-sm">Produk Terlaris</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Varian Tahu Isi Modifikasi Masakini</h2>
+                <p class="text-slate-500 text-base sm:text-lg">Tahu isi dengan isian padat berlimpah dan renyah yang dimodifikasi khusus untuk lidah modern pecinta jajanan gurih-pedas.</p>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
+                <!-- Product 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-amber-100 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="h-48 relative overflow-hidden bg-slate-100">
+                        <span class="absolute top-4 left-4 bg-red-600 text-white font-bold text-xs px-3 py-1 rounded-full uppercase tracking-wider z-10 animate-pulse">Hot Seller</span>
+                        <img src="images/ayam suwir.jpg" alt="Tahu Ayam Suwir Mercon" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110" onerror="this.onerror=null; this.src='https://placehold.co/600x400/ef4444/ffffff?text=Ayam+Suwir+Mercon';">
+                    </div>
+                    <div class="p-6 space-y-3">
+                        <div class="flex justify-between items-start">
+                            <h3 class="text-lg font-bold text-slate-900">Tahu Ayam Suwir Mercon</h3>
+                            <span class="text-amber-600 font-extrabold">Rp3.500</span>
+                        </div>
+                        <p class="text-sm text-slate-500">Tahu isi sayur padat dicampur suwiran daging ayam segar dengan sambal mercon lumer yang gurih maksimal.</p>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs font-semibold bg-red-50 text-red-600 px-2.5 py-1 rounded-full"><i class="fa-solid fa-fire mr-1"></i>Sangat Pedas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-amber-100 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="h-48 relative overflow-hidden bg-slate-100">
+                        <span class="absolute top-4 left-4 bg-amber-500 text-white font-bold text-xs px-3 py-1 rounded-full uppercase tracking-wider z-10">Unik</span>
+                        <img src="images/tongkol kemangi.jpg" alt="Tahu Tongkol Kemangi" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110" onerror="this.onerror=null; this.src='https://placehold.co/600x400/059669/ffffff?text=Tongkol+Kemangi';">
+                    </div>
+                    <div class="p-6 space-y-3">
+                        <div class="flex justify-between items-start">
+                            <h3 class="text-lg font-bold text-slate-900">Tahu Tongkol Kemangi</h3>
+                            <span class="text-amber-600 font-extrabold">Rp3.500</span>
+                        </div>
+                        <p class="text-sm text-slate-500">Isian daging tongkol suwir bumbu balado khas nusantara dipadukan wangi harum daun kemangi segar yang lezat.</p>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs font-semibold bg-emerald-50 text-emerald-600 px-2.5 py-1 rounded-full"><i class="fa-solid fa-leaf mr-1"></i>Harum Rempah</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-amber-100 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="h-48 relative overflow-hidden bg-slate-100">
+                        <img src="images/tahu tetelan.jpg" alt="Tahu isi tetelan" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110" onerror="this.onerror=null; this.src='https://placehold.co/600x400/d97706/ffffff?text=Sosis+Mozzarella';">
+                    </div>
+                    <div class="p-6 space-y-3">
+                        <div class="flex justify-between items-start">
+                            <h3 class="text-lg font-bold text-slate-900">Tahu isi tetelan Pedas</h3>
+                            <span class="text-amber-600 font-extrabold">Rp5.000</span>
+                        </div>
+                        <p class="text-sm text-slate-500">Perpaduan sempurna tahu goreng renyah dengan isian tetelan sapi premium yang melimpah. Dimasak dengan bumbu mercon super pedas yang bikin nagih di setiap gigitan!.</p>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs font-semibold bg-amber-50 text-amber-600 px-2.5 py-1 rounded-full"><i class="fa-solid fa-cheese mr-1"></i>Tetelan Melimpah</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-amber-100 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="h-48 relative overflow-hidden bg-slate-100">
+                        <img src="images/tahu bihun.jpg" alt="Tahu isi bihun" class="w-full h-full object-cover transition-transform duration-500 hover:scale-110" onerror="this.onerror=null; this.src='https://placehold.co/600x400/e11d48/ffffff?text=Creamy+Bolognese';">
+                    </div>
+                    <div class="p-6 space-y-3">
+                        <div class="flex justify-between items-start">
+                            <h3 class="text-lg font-bold text-slate-900">Tahu isi bihun</h3>
+                            <span class="text-amber-600 font-extrabold">Rp3.000</span>
+                        </div>
+                        <p class="text-sm text-slate-500">Camilan legendaris yang selalu di hati. Tahu goreng renyah dengan isian bihun lembut yang sudah dibumbui secara pas, gurih, dan sedap. Cocok untuk teman ngeteh atau ngopi!.</p>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs font-semibold bg-rose-50 text-rose-600 px-2.5 py-1 rounded-full"><i class="fa-solid fa-stroopwafel mr-1"></i>Gurih & Renyah</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Custom Box Builder Section -->
+    <section id="simulasi-box" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <span class="text-amber-500 font-bold uppercase tracking-wider text-xs sm:text-sm">Rancang Sendiri</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Simulasi Custom Snack Box Anda</h2>
+                <p class="text-slate-500 text-sm sm:text-base">Pilih jajanan premium di bawah ini, sesuaikan jumlah porsi box Anda, hitung otomatis estimasi harga, lalu langsung kirim orderan via WhatsApp!</p>
+            </div>
+
+            <!-- Main Interactive UI Container -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mt-12 items-start">
+                <!-- Left Column: Snack Selector (lg:col-span-8) -->
+                <div class="lg:col-span-8 space-y-6">
+                    <h3 class="text-xl font-bold text-slate-900 flex items-center space-x-2 border-b pb-3">
+                        <i class="fa-solid fa-plus-minus text-amber-500"></i>
+                        <span>Pilih Item Jajanan Premium Anda</span>
+                    </h3>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" id="snack-selection-list">
+                        <!-- Items will be dynamically populated/augmented here, initialized by JS -->
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Box Real-Time Review Panel (lg:col-span-4) -->
+                <div class="lg:col-span-4 bg-amber-50/50 p-6 rounded-3xl border-2 border-amber-100 shadow-sm sticky top-24">
+                    <h3 class="text-lg font-bold text-slate-900 border-b pb-3 flex items-center justify-between">
+                        <span>Ringkasan Box</span>
+                        <span class="text-xs bg-amber-500 text-white font-bold px-2.5 py-1 rounded-full" id="box-item-count">0 Item</span>
+                    </h3>
+
+                    <!-- Visual Representation of Box List -->
+                    <div class="py-4 space-y-3 min-h-[120px] max-h-[250px] overflow-y-auto" id="selected-summary-list">
+                        <!-- Selected items show here -->
+                        <p class="text-slate-400 text-sm text-center py-8">Belum ada kue dipilih.<br>Pilih kue di panel sebelah kiri!</p>
+                    </div>
+
+                    <!-- Input Quantity of Box -->
+                    <div class="pt-4 border-t border-amber-200/60 space-y-3">
+                        <div class="flex justify-between items-center">
+                            <label class="font-semibold text-sm text-slate-700" for="box-qty">Jumlah Pesanan Box:</label>
+                            <div class="flex items-center space-x-2">
+                                <button onclick="changeBoxQty(-10)" class="w-8 h-8 rounded-full bg-amber-200 text-amber-800 hover:bg-amber-300 transition-colors font-bold text-sm">-10</button>
+                                <input type="number" id="box-qty" min="15" value="30" class="w-16 text-center border-2 border-amber-300 rounded-lg p-1.5 font-bold focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
+                                <button onclick="changeBoxQty(10)" class="w-8 h-8 rounded-full bg-amber-200 text-amber-800 hover:bg-amber-300 transition-colors font-bold text-sm">+10</button>
+                            </div>
+                        </div>
+                        <p class="text-[10px] text-amber-600 text-right font-medium">*Minimal pemesanan khusus custom box adalah 15 box</p>
+                    </div>
+
+                    <!-- Real-Time Calculations -->
+                    <div class="mt-4 pt-4 border-t border-amber-200/60 space-y-2 text-sm">
+                        <div class="flex justify-between text-slate-600">
+                            <span>Harga per Box:</span>
+                            <span id="price-per-box">Rp0</span>
+                        </div>
+                        <div class="flex justify-between text-lg font-extrabold text-slate-900">
+                            <span>Estimasi Total:</span>
+                            <span id="total-price" class="text-amber-600">Rp0</span>
+                        </div>
+                    </div>
+
+                    <!-- Form Input Data Pemesan -->
+                    <div class="mt-6 space-y-3">
+                        <input type="text" id="cust-name" placeholder="Nama Anda" class="w-full border border-amber-200 rounded-xl p-3 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 bg-white">
+                        <input type="text" id="cust-date" placeholder="Tanggal Acara (Misal: 15 Juni)" class="w-full border border-amber-200 rounded-xl p-3 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 bg-white">
+                    </div>
+
+                    <!-- Order Action Button -->
+                   <!-- Order Action Button -->
+<a href="https://wa.me/087740358387" target="_blank" id="send-whatsapp-order" class="w-full mt-6 bg-emerald-600 block text-center">
+    <i class="fa-brands fa-whatsapp text-xl"></i>
+    <span>Pesan via WhatsApp</span>
+</a>
+        </div>
+    </section>
+
+    <!-- Pre-designed Packages Section -->
+    <section id="paket" class="py-20 bg-amber-50/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <span class="text-amber-500 font-bold uppercase tracking-wider text-xs sm:text-sm">Rekomendasi Praktis</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Paket Hemat Siap Pesan</h2>
+                <p class="text-slate-500 text-base sm:text-lg">Cocok untuk rapat kantor, arisan, hingga bekal karya wisata anak sekolah.</p>
+            </div>
+
+            <!-- Package Options -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                <!-- Package 1: Ekonomis -->
+                <div class="bg-white rounded-3xl p-8 border border-amber-100 flex flex-col justify-between hover:shadow-xl transition-all-300">
+                    <div class="space-y-4">
+                        <span class="bg-amber-100 text-amber-800 text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Acara Santai / Rapat</span>
+                        <h3 class="text-2xl font-black text-slate-900">Paket Hemat Sore</h3>
+                        <p class="text-slate-500 text-sm">Sangat pas untuk arisan RT atau kumpul keluarga santai sore hari.</p>
+                        
+                        <!-- Price -->
+                        <div class="py-4 border-y border-slate-100">
+                            <span class="text-4xl font-black text-slate-900">Rp7.500</span>
+                            <span class="text-slate-400 text-sm">/ Box</span>
+                        </div>
+
+                        <!-- Included items -->
+                        <ul class="space-y-3 text-slate-600 text-sm">
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-regular fa-circle-check text-amber-500"></i>
+                                <span>1 Tahu Isi Ayam Mercon</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-regular fa-circle-check text-amber-500"></i>
+                                <span>1 Kue Dadar Gulung Manis</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-regular fa-circle-check text-amber-500"></i>
+                                <span>1 Air Mineral Gelas</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <button onclick="orderStaticPackage('Paket Hemat Sore', 7500)" class="w-full mt-8 bg-amber-500 hover:bg-amber-600 text-white font-bold py-3.5 rounded-xl transition-all-300">
+                        Pesan Paket Ini
+                    </button>
+                </div>
+
+                <!-- Package 2: Standard (Recommended) -->
+                <div class="bg-white rounded-3xl p-8 border-2 border-amber-400 flex flex-col justify-between relative shadow-lg scale-105 z-10">
+                    <!-- Featured Badge -->
+                    <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-amber-500 text-white text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-widest shadow-md">Paling Populer</span>
+                    
+                    <div class="space-y-4">
+                        <span class="bg-amber-100 text-amber-800 text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Formal & Rapat</span>
+                        <h3 class="text-2xl font-black text-slate-900">Paket Kantor Premium</h3>
+                        <p class="text-slate-500 text-sm">Dirancang eksklusif untuk rapat kantor, instansi, atau acara penting.</p>
+                        
+                        <!-- Price -->
+                        <div class="py-4 border-y border-slate-100">
+                            <span class="text-4xl font-black text-slate-900">Rp10.500</span>
+                            <span class="text-slate-400 text-sm">/ Box</span>
+                        </div>
+
+                        <!-- Included items -->
+                        <ul class="space-y-3 text-slate-600 text-sm">
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-regular fa-circle-check text-amber-500"></i>
+                                <span>1 Tahu Sosis Mozzarella</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-regular fa-circle-check text-amber-500"></i>
+                                <span>1 Risoles Creamy Bolognese</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-regular fa-circle-check text-amber-500"></i>
+                                <span>1 Kue Klepon Pandan Premium</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-regular fa-circle-check text-amber-500"></i>
+                                <span>1 Air Mineral Gelas</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <button onclick="orderStaticPackage('Paket Kantor Premium', 10500)" class="w-full mt-8 bg-amber-500 hover:bg-amber-600 text-white font-bold py-3.5 rounded-xl transition-all-300">
+                        Pesan Paket Ini
+                    </button>
+                </div>
+
+                <!-- Package 3: Premium -->
+                <div class="bg-white rounded-3xl p-8 border border-amber-100 flex flex-col justify-between hover:shadow-xl transition-all-300">
+                    <div class="space-y-4">
+                        <span class="bg-amber-100 text-amber-800 text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Acara Mewah</span>
+                        <h3 class="text-2xl font-black text-slate-900">Paket Hajatan Istimewa</h3>
+                        <p class="text-slate-500 text-sm">Sempurna untuk melengkapi berkah hajatan pernikahan atau syukuran keluarga.</p>
+                        
+                        <!-- Price -->
+                        <div class="py-4 border-y border-slate-100">
+                            <span class="text-4xl font-black text-slate-900">Rp13.000</span>
+                            <span class="text-slate-400 text-sm">/ Box</span>
+                        </div>
+
+                        <!-- Included items -->
+                        <ul class="space-y-3 text-slate-600 text-sm">
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-regular fa-circle-check text-amber-500"></i>
+                                <span>1 Tahu Tongkol Kemangi</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-regular fa-circle-check text-amber-500"></i>
+                                <span>1 Klepon Pandan Premium</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-regular fa-circle-check text-amber-500"></i>
+                                <span>1 Pastel Telur Wortel</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i class="fa-regular fa-circle-check text-amber-500"></i>
+                                <span>1 Air Mineral</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <button onclick="orderStaticPackage('Paket Hajatan Istimewa', 13000)" class="w-full mt-8 bg-amber-500 hover:bg-amber-600 text-white font-bold py-3.5 rounded-xl transition-all-300">
+                        Pesan Paket Ini
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <span class="text-amber-500 font-bold uppercase tracking-wider text-xs sm:text-sm">Ulasan Pelanggan</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Apa Kata Mereka yang Sudah Mencoba?</h2>
+                <p class="text-slate-500 text-base sm:text-lg">Kepuasan rasa dan kualitas kebersihan adalah fokus utama dedikasi harian kami.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+                <!-- Testimonial 1 -->
+                <div class="bg-amber-50/30 p-8 rounded-3xl border border-amber-100 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-500 space-x-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-600 italic">"Pesen 50 Box untuk acara arisan RT kemarin, ibu-ibu pada nanyain belinya di mana karena tahu ayam merconnya enak bgt, isinya penuh dan masih anget krispi pas dianter."</p>
+                    </div>
+                    <div class="flex items-center space-x-3 mt-6">
+                        <div class="w-10 h-10 rounded-full bg-amber-200 flex items-center justify-center font-bold text-amber-800 text-sm">IB</div>
+                        <div>
+                            <span class="block font-bold text-slate-900 text-sm">Ibu Budi</span>
+                            <span class="text-xs text-slate-400">Arisan RT - Jakarta</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-amber-50/30 p-8 rounded-3xl border border-amber-100 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-500 space-x-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-600 italic">"Sangat terbantu sama web ini! Bisa rakit isian snack box sendiri di HP terus harganya langsung ketahuan. Pengirimannya tepat waktu pas rapat mulai."</p>
+                    </div>
+                    <div class="flex items-center space-x-3 mt-6">
+                        <div class="w-10 h-10 rounded-full bg-amber-200 flex items-center justify-center font-bold text-amber-800 text-sm">PN</div>
+                        <div>
+                            <span class="block font-bold text-slate-900 text-sm">Pak Nanang</span>
+                            <span class="text-xs text-slate-400">Panitia Rapat Kantor</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-amber-50/30 p-8 rounded-3xl border border-amber-100 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex text-amber-500 space-x-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-600 italic">"Anak-anak sekolah suka banget sama Tahu Tongkol Kemangi nya. Isian Tongkol nya enak ga amis sama sekali, bungkus mikanya juga kelihatan bersih banget kelas bintang lima."</p>
+                    </div>
+                    <div class="flex items-center space-x-3 mt-6">
+                        <div class="w-10 h-10 rounded-full bg-amber-200 flex items-center justify-center font-bold text-amber-800 text-sm">IK</div>
+                        <div>
+                            <span class="block font-bold text-slate-900 text-sm">Ibu Kartika</span>
+                            <span class="text-xs text-slate-400">Komite Sekolah Dasar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How To Order Section -->
+    <section class="py-20 bg-amber-50/10 border-t border-amber-100/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <span class="text-amber-500 font-bold uppercase tracking-wider text-xs sm:text-sm">Alur Kerja</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Cara Pemesanan yang Mudah</h2>
+                <p class="text-slate-500 text-base">Hanya butuh 4 langkah mudah sampai snack box lezat kami tiba di lokasi Anda.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mt-16 text-center">
+                <!-- Step 1 -->
+                <div class="space-y-4 relative">
+                    <div class="w-16 h-16 bg-amber-500 text-white font-extrabold text-xl rounded-full flex items-center justify-center mx-auto shadow-md">1</div>
+                    <h4 class="font-bold text-slate-900">Rakit & Pilih</h4>
+                    <p class="text-sm text-slate-500 px-4">Pilih jenis kue kesukaan Anda di fitur Custom Box atau pilih Paket Hemat.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="space-y-4 relative">
+                    <div class="w-16 h-16 bg-amber-500 text-white font-extrabold text-xl rounded-full flex items-center justify-center mx-auto shadow-md">2</div>
+                    <h4 class="font-bold text-slate-900">Kirim WhatsApp</h4>
+                    <p class="text-sm text-slate-500 px-4">Tekan tombol kirim dan rincian pesanan terkirim otomatis secara rapi.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="space-y-4 relative">
+                    <div class="w-16 h-16 bg-amber-500 text-white font-extrabold text-xl rounded-full flex items-center justify-center mx-auto shadow-md">3</div>
+                    <h4 class="font-bold text-slate-900">DP & Konfirmasi</h4>
+                    <p class="text-sm text-slate-500 px-4">Lakukan pembayaran uang muka (DP) 50% untuk kepastian jadwal masak.</p>
+                </div>
+                <!-- Step 4 -->
+                <div class="space-y-4 relative">
+                    <div class="w-16 h-16 bg-amber-500 text-white font-extrabold text-xl rounded-full flex items-center justify-center mx-auto shadow-md">4</div>
+                    <h4 class="font-bold text-slate-900">Siap Dikirim</h4>
+                    <p class="text-sm text-slate-500 px-4">Snack dikirim dalam keadaan fresh, hangat, aman, dan higienis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-slate-900 text-slate-400 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <!-- Branding -->
+            <div class="space-y-4 md:col-span-2">
+                <div class="flex items-center space-x-2 text-white">
+                    <div class="bg-amber-500 p-2 rounded-xl">
+                        <i class="fa-solid fa-cookie-bite text-xl"></i>
+                    </div>
+                    <span class="text-xl font-extrabold tracking-tight">MasaKini</span>
+                </div>
+                <p class="text-sm leading-relaxed max-w-sm">Membantu memperlancar event berharga Anda dengan konsumsi snack box tradisional modifikasi yang bersih, terjangkau, dan sangat lezat.</p>
+            </div>
+
+            <!-- Contacts -->
+            <div class="space-y-4">
+                <h4 class="text-white font-bold text-lg">Hubungi Kami</h4>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex items-center space-x-2">
+                        <i class="fa-solid fa-location-dot text-amber-500"></i>
+                        <span>Harjowinangun Lorong HawayClub (Menerima Catering Rumahan)</span>
+                    </li>
+                    <li class="flex items-center space-x-2">
+                        <i class="fa-solid fa-phone text-amber-500"></i>
+                        <span>+62 877-4035-8387</span>
+                    </li>
+                    <li class="flex items-center space-x-2">
+                        <i class="fa-solid fa-envelope text-amber-500"></i>
+                        <span>halo@masakinicamilan.com</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Operational Hours -->
+            <div class="space-y-4">
+                <h4 class="text-white font-bold text-lg">Jam Operasional</h4>
+                <p class="text-sm">Setiap Hari: 06.00 WIB - 18.00 WIB</p>
+                <p class="text-xs text-amber-500 font-semibold">*Pemesanan Besar Maksimal H-2 Acara</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-slate-800 mt-12 pt-8 text-center text-xs">
+            <p>&copy; 2026 MasaKini Camilan & Snack Box. All Rights Reserved. Created with Love & Passion.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // --- Mobile Menu Toggle logic ---
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile drawer when clicking anchor links
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // --- Custom Box Builder State Management ---
+        const AV_SNACKS = [
+            { id: 'tahu-mercon', name: 'Tahu Ayam Mercon', price: 3500, type: 'Gorengan Asin' },
+            { id: 'tahu-tongkol', name: 'Tahu Tongkol Kemangi', price: 3500, type: 'Gorengan Asin' },
+            { id: 'tahu-mozza', name: 'Tahu Sosis Mozzarella', price: 4000, type: 'Gorengan Asin' },
+            { id: 'risol-bolo', name: 'Risoles Creamy Bolognese', price: 3500, type: 'Gorengan Asin' },
+            { id: 'klepon-pandan', name: 'Klepon Pandan (isi 4)', price: 3000, type: 'Kue Tradisional Manis' },
+            { id: 'dadar-gulung', name: 'Dadar Gulung Cokelat', price: 3000, type: 'Kue Tradisional Manis' },
+            { id: 'lemper-ayam', name: 'Lemper Sapi Premium', price: 3500, type: 'Kue Tradisional Gurih' },
+            { id: 'air-gelas', name: 'Air Mineral Gelas', price: 500, type: 'Minuman' }
+        ];
+
+        // Track user selections: { [snackId]: quantity }
+        let selectedItems = {};
+
+        // Render Snack choices into the DOM
+        function renderSnackChoices() {
+            const listContainer = document.getElementById('snack-selection-list');
+            listContainer.innerHTML = '';
+
+            AV_SNACKS.forEach(snack => {
+                const currentQty = selectedItems[snack.id] || 0;
+                const card = document.createElement('div');
+                card.className = "bg-amber-50/30 p-4 rounded-2xl border border-amber-100 flex items-center justify-between shadow-sm transition-all duration-200";
+                
+                card.innerHTML = `
+                    <div>
+                        <span class="block text-[10px] text-amber-600 font-bold uppercase tracking-wider">${snack.type}</span>
+                        <h4 class="font-bold text-slate-800 text-sm sm:text-base">${snack.name}</h4>
+                        <span class="text-sm font-semibold text-slate-500">Rp ${snack.price.toLocaleString('id-ID')} / pc</span>
+                    </div>
+                    <div class="flex items-center space-x-3 bg-white p-2 rounded-xl border border-amber-200">
+                        <button onclick="updateSnackQty('${snack.id}', -1)" class="w-8 h-8 rounded-lg bg-amber-50 text-amber-700 hover:bg-amber-100 transition-colors font-bold text-lg flex items-center justify-center">-</button>
+                        <span class="w-6 text-center font-bold text-slate-800" id="display-qty-${snack.id}">${currentQty}</span>
+                        <button onclick="updateSnackQty('${snack.id}', 1)" class="w-8 h-8 rounded-lg bg-amber-50 text-amber-700 hover:bg-amber-100 transition-colors font-bold text-lg flex items-center justify-center">+</button>
+                    </div>
+                `;
+                listContainer.appendChild(card);
+            });
+        }
+
+        // Handle addition and subtraction of snacks
+        window.updateSnackQty = function(snackId, val) {
+            const current = selectedItems[snackId] || 0;
+            const updated = Math.max(0, current + val);
+            
+            if (updated === 0) {
+                delete selectedItems[snackId];
+            } else {
+                selectedItems[snackId] = updated;
+            }
+            
+            // Re-render UI segments
+            document.getElementById(`display-qty-${snackId}`).innerText = updated;
+            calculateAndReview();
+        }
+
+        // Change target total box amount
+        window.changeBoxQty = function(val) {
+            const input = document.getElementById('box-qty');
+            let current = parseInt(input.value) || 0;
+            let updated = Math.max(15, current + val); // Min 15 box constraint
+            input.value = updated;
+            calculateAndReview();
+        }
+
+        document.getElementById('box-qty').addEventListener('input', () => {
+            let input = document.getElementById('box-qty');
+            let val = parseInt(input.value);
+            if (isNaN(val) || val < 15) {
+                input.value = 15;
+            }
+            calculateAndReview();
+        });
+
+        // Compute total pricing structures
+        function calculateAndReview() {
+            const summaryContainer = document.getElementById('selected-summary-list');
+            const totalItemBadge = document.getElementById('box-item-count');
+            const pricePerBoxLabel = document.getElementById('price-per-box');
+            const totalPriceLabel = document.getElementById('total-price');
+
+            // Collect active items
+            const activeItems = Object.keys(selectedItems).map(id => {
+                const item = AV_SNACKS.find(x => x.id === id);
+                return {
+                    ...item,
+                    qty: selectedItems[id]
+                };
+            });
+
+            // If empty display generic prompt
+            if (activeItems.length === 0) {
+                summaryContainer.innerHTML = `
+                    <p class="text-slate-400 text-sm text-center py-8">Belum ada kue dipilih.<br>Pilih kue di panel sebelah kiri!</p>
+                `;
+                totalItemBadge.innerText = "0 Item";
+                pricePerBoxLabel.innerText = "Rp0";
+                totalPriceLabel.innerText = "Rp0";
+                return;
+            }
+
+            // Calculate cost structures
+            let costPerBox = 0;
+            let totalUniqueSnackCount = 0;
+            
+            summaryContainer.innerHTML = '';
+            
+            activeItems.forEach(item => {
+                costPerBox += item.price * item.qty;
+                totalUniqueSnackCount += item.qty;
+
+                const summaryRow = document.createElement('div');
+                summaryRow.className = "flex justify-between items-center bg-white p-3 rounded-xl border border-amber-100 text-sm shadow-xs";
+                summaryRow.innerHTML = `
+                    <div>
+                        <span class="font-semibold text-slate-800">${item.name}</span>
+                        <span class="block text-xs text-slate-400">Rp ${item.price.toLocaleString('id-ID')} x ${item.qty}</span>
+                    </div>
+                    <span class="font-bold text-amber-600">Rp ${(item.price * item.qty).toLocaleString('id-ID')}</span>
+                `;
+                summaryContainer.appendChild(summaryRow);
+            });
+
+            // Adjust totals dynamically
+            const targetBoxQuantity = parseInt(document.getElementById('box-qty').value) || 15;
+            const absoluteGrandTotal = costPerBox * targetBoxQuantity;
+
+            totalItemBadge.innerText = `${totalUniqueSnackCount} Pcs / Box`;
+            pricePerBoxLabel.innerText = `Rp ${costPerBox.toLocaleString('id-ID')}`;
+            totalPriceLabel.innerText = `Rp ${absoluteGrandTotal.toLocaleString('id-ID')}`;
+        }
+
+        // Form Submission through WhatsApp redirect
+        document.getElementById('send-whatsapp-order').addEventListener('click', () => {
+            const customerName = document.getElementById('cust-name').value.trim() || 'Pelanggan';
+            const eventDate = document.getElementById('cust-date').value.trim() || '(Sesuai Konfirmasi)';
+            const boxQuantity = document.getElementById('box-qty').value;
+
+            const activeItems = Object.keys(selectedItems).map(id => {
+                const item = AV_SNACKS.find(x => x.id === id);
+                return {
+                    ...item,
+                    qty: selectedItems[id]
+                };
+            });
+
+            if (activeItems.length === 0) {
+                alert('Silakan pilih setidaknya 1 item kue untuk merakit Snack Box Anda!');
+                return;
+            }
+
+            // Construct text template dynamically
+            let costPerBox = 0;
+            let itemTextSection = '';
+
+            activeItems.forEach(item => {
+                costPerBox += item.price * item.qty;
+                itemTextSection += `- ${item.name} (${item.qty} Pcs)\n`;
+            });
+
+            const grandTotal = costPerBox * boxQuantity;
+
+            const basePhoneNumber = '6281234567890'; // Silahkan ganti dengan No WA aktifmu
+            const msgBody = `Halo Kak, Saya ingin memesan Custom Snack Box melalui Website MasaKini!\n\n` +
+                            `*DETAIL PEMESAN*\n` +
+                            `• Nama Pemesan: ${customerName}\n` +
+                            `• Tanggal Acara: ${eventDate}\n\n` +
+                            `*RINCIAN ISI SNACK BOX*\n` +
+                            `${itemTextSection}\n` +
+                            `*RINGKASAN HARGA*\n` +
+                            `• Jumlah Box: ${boxQuantity} Box\n` +
+                            `• Estimasi Per Box: Rp ${costPerBox.toLocaleString('id-ID')}\n` +
+                            `• Total Keseluruhan: *Rp ${grandTotal.toLocaleString('id-ID')}*\n\n` +
+                            `Mohon dibantu konfirmasi ketersediaan slotnya ya Kak. Terima kasih!`;
+
+            const encodedMessage = encodeURIComponent(msgBody);
+            const waUrl = `https://api.whatsapp.com/send?phone=${basePhoneNumber}&text=${encodedMessage}`;
+            
+            // Redirect smoothly to WhatsApp API
+            window.open(waUrl, '_blank');
+        });
+
+        // Function helper to order Static Premade Packages
+        window.orderStaticPackage = function(packageName, pricePerBox) {
+            const basePhoneNumber = '6281234567890'; // Silahkan ganti dengan No WA aktifmu
+            const defaultQty = 30; // default order qty for quick order
+
+            const msgBody = `Halo Kak, Saya tertarik untuk memesan Paket Hemat yang ada di Website MasaKini!\n\n` +
+                            `• Nama Paket: *${packageName}*\n` +
+                            `• Estimasi Per Box: Rp ${pricePerBox.toLocaleString('id-ID')}\n` +
+                            `• Rencana Pesan: ${defaultQty} Box (Bisa dicustom saat chat)\n` +
+                            `• Estimasi Total: Rp ${(pricePerBox * defaultQty).toLocaleString('id-ID')}\n\n` +
+                            `Mohon dibantu info ketersediaan slotnya ya Kak. Terima kasih!`;
+
+            const encodedMessage = encodeURIComponent(msgBody);
+            const waUrl = `https://api.whatsapp.com/send?phone=${basePhoneNumber}&text=${encodedMessage}`;
+            window.open(waUrl, '_blank');
+        }
+
+        // Initialize elements
+        window.onload = function() {
+            renderSnackChoices();
+        }
+    </script>
+</body>
+</html>
+```
+
+
